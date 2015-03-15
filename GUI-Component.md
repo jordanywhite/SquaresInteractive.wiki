@@ -1,0 +1,1 @@
+If you want to check progress on the graphical aspects of the project, here is the [GUI code](https://github.com/piekstra/Squares-Interactive-GUI). While I am still deciding on the scope and complexity of the interface I will be keeping it separate from the main master branch of this repository.
